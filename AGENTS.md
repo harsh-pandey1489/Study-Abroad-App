@@ -1,3 +1,19 @@
-# Expo HAS CHANGED
+# Study Abroad App
 
-Read the exact versioned docs at https://docs.expo.dev/versions/v56.0.0/ before writing any code.
+A React Native application built with Expo.
+
+## Features
+
+- Home screen displaying universities
+- Details screen
+- Responsive UI
+- Reusable components
+- React Navigation
+
+## Installation
+
+npm install
+
+## Run
+
+npx expo start
